@@ -191,37 +191,6 @@
       "enabled": false,
       "bus": "i2c_top",
       "notes": "Sits on the I2C port, so enable that as well."
-    },
-    {
-      "type": "precharge_dac",
-      "name": "Precharge DAC (Chargebyte CCS)",
-      "enabled": false,
-      "bus": "i2c_top",
-      "notes": "MCP4725 for the Chargebyte CCS battery. Sits on the I2C port, so enable that as well.",
-      "address": "0x61"
-    },
-    {
-      "type": "chademo",
-      "name": "CHAdeMO connector",
-      "enabled": false,
-      "notes": "Takes over the second and third battery contactor pins, so disable those two ports when enabling this one. The ct pin is on ADC1, which stays usable with Wi-Fi up.",
-      "gpio": {
-        "pin2": 16,
-        "pin4": 4,
-        "pin7": 47,
-        "pin10": 15,
-        "lock": 40,
-        "ct": 5
-      }
-    },
-    {
-      "type": "current_sensor_adc",
-      "name": "Current sensor input",
-      "enabled": false,
-      "notes": "On IO01 of the configurable QWIIC port (ADC1 channel 0), which every layout gives to another function: battery wake-up, display SDA or equipment stop. Enable it in place of that one.",
-      "gpio": {
-        "pin": 1
-      }
     }
   ]
 }
