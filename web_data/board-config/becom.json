@@ -125,16 +125,6 @@
       }
     },
     {
-      "type": "precharge_control",
-      "name": "HIA4V1 precharge control",
-      "enabled": false,
-      "notes": "Reuses the primary contactor pins, so it replaces contactor_control rather than running alongside it.",
-      "gpio": {
-        "hia4v1": 45,
-        "inverter_disconnect": 47
-      }
-    },
-    {
       "type": "sma_enable",
       "name": "SMA inverter contactor enable",
       "enabled": true,
@@ -150,15 +140,6 @@
       "gpio": {
         "wup1": 2,
         "wup2": 41
-      }
-    },
-    {
-      "type": "current_sensor_adc",
-      "name": "Current sensor input",
-      "enabled": true,
-      "notes": "On IO4 of expansion socket J5, pin 23 (ADC1 channel 3), with +3.3 V on pin 29 and GND on pin 13. Nothing else uses it.",
-      "gpio": {
-        "pin": 4
       }
     }
   ]
