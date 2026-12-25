@@ -10,16 +10,6 @@
   },
   "ports": [
     {
-      "type": "statusled",
-      "name": "Status LED",
-      "enabled": false,
-      "led_count": 1,
-      "max_brightness": 40,
-      "gpio": {
-        "pin": 2
-      }
-    },
-    {
       "type": "longpress_reset",
       "name": "Start AP/Wipe Net/Reset button",
       "enabled": true,
@@ -126,15 +116,6 @@
       "enabled": true,
       "gpio": {
         "pin": 7
-      }
-    },
-    {
-      "type": "current_sensor_adc",
-      "name": "Current sensor input",
-      "enabled": false,
-      "notes": "On the 4-pin SH1.0 connector (ADC1 channel 0). IO1 is the second CAN FD interface's chip select in this wiring, so this stays off.",
-      "gpio": {
-        "pin": 1
       }
     }
   ]
